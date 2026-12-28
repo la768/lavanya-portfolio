@@ -1,0 +1,198 @@
+@use "tailwindcss";
+
+:root {
+  --foreground-rgb: rgb(211, 216, 232);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background-color: #0d1224;
+}
+
+.page-splash {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  align-items: center;
+  justify-content: center;
+  background: #060b14;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 450ms ease, visibility 450ms ease;
+}
+
+.page-splash--visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.page-splash--hidden {
+  pointer-events: none;
+}
+
+.page-splash__ambient {
+  position: absolute;
+  inset: -25%;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 38% 38%, rgba(46, 242, 198, 0.14), transparent 43%),
+    radial-gradient(ellipse at 64% 62%, rgba(217, 70, 239, 0.12), transparent 44%);
+  animation: splash-ambient 7s ease-in-out infinite alternate;
+}
+
+.page-splash__blueprint {
+  position: absolute;
+  width: min(100vw, 680px);
+  height: auto;
+  aspect-ratio: 1;
+  pointer-events: none;
+}
+
+.page-splash__radar--outer {
+  transform-box: view-box;
+  transform-origin: center;
+  animation: splash-radar 28s linear infinite;
+}
+
+.page-splash__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+.page-splash__badge {
+  width: min(136px, 36vw);
+  aspect-ratio: 1;
+  padding: 2px;
+  border-radius: 26px;
+  background: linear-gradient(135deg, #2ef2c6 0%, #8b5cf6 55%, #ec4899 100%);
+  box-shadow: -12px -8px 48px rgba(46, 242, 198, 0.16), 12px 10px 52px rgba(217, 70, 239, 0.14);
+}
+
+.page-splash__mark {
+  position: relative;
+  display: grid;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  background: rgba(17, 25, 40, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  color: #2ef2c6;
+  font-size: clamp(2.25rem, 8vw, 3.5rem);
+  font-weight: 750;
+  letter-spacing: -0.08em;
+  text-shadow: 0 0 24px rgba(46, 242, 198, 0.55);
+}
+
+.page-splash__mark::before {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+  content: "";
+}
+
+.page-splash__track {
+  position: relative;
+  width: min(340px, 78vw);
+  height: 8px;
+  margin-top: 32px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 9999px;
+  background: rgba(148, 163, 184, 0.12);
+}
+
+.page-splash__track span {
+  position: relative;
+  display: block;
+  width: 38%;
+  height: 100%;
+  overflow: visible;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #2ef2c6 0%, #6366f1 55%, #ec4899 100%);
+  animation: splash-progress 1.65s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+.page-splash__track span::after {
+  position: absolute;
+  top: 50%;
+  right: -5px;
+  width: 11px;
+  height: 11px;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff 0%, #fbcfe8 30%, rgba(236, 72, 153, 0) 74%);
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.85), 0 0 22px rgba(236, 72, 153, 0.7);
+  content: "";
+}
+
+.page-splash__status {
+  margin-top: 16px;
+  color: #cbd5e1;
+  font-size: 0.9rem;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+}
+
+@keyframes splash-progress {
+  from { transform: translateX(-115%); }
+  to { transform: translateX(275%); }
+}
+
+@keyframes splash-ambient {
+  from { opacity: 0.72; transform: scale(0.98); }
+  to { opacity: 1; transform: scale(1.02); }
+}
+
+@keyframes splash-radar {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-splash__ambient,
+  .page-splash__radar--outer,
+  .page-splash__track span {
+    animation: none;
+  }
+}
+
+.sticky-card {
+  --index: 1;
+  // padding-top: calc(var(--index) * 2.5rem);
+  top: calc(var(--index) * 4rem);
+}
+
+.sticky-card:nth-child(2) {
+  --index: 2;
+}
+
+.sticky-card:nth-child(3) {
+  --index: 3;
+}
+
+.sticky-card:nth-child(4) {
+  --index: 4;
+}
+
+.sticky-card:nth-child(n + 5) {
+  --index: 5;
+}

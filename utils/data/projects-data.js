@@ -1,0 +1,88 @@
+export const projectsData = [
+    {
+        id: 1,
+        name: "LeetCode Automation Toolkit",
+        description: "Built a Python toolkit for organizing solution banks, skipping problems already recorded in a local solved ledger, submitting solutions on the account owner's behalf, and tracking verdicts. Includes solution-bank maintenance utilities and a separate Playwright browser demonstration. Intended for personal, educational use; credentials and session cookies must remain private, and platform rules should be reviewed before use.",
+        tools: ["Python", "Playwright", "Chromium", "HTTP APIs", "JSON", "Windows Automation"],
+        role: "Automation Developer",
+        code: "https://github.com/la768/leetcode-automation",
+        demo: "",
+    },
+    {
+        id: 2,
+        name: "LinkedIn CLI Posting Automation",
+        description: "Built a Python command-line posting workflow that authenticates a personal LinkedIn session, verifies account identity, and publishes text and image posts. This project focuses on designing and implementing the posting automation; it uses an unofficial, undocumented LinkedIn web API rather than an official integration.",
+        tools: ["Python", "argparse", "HTTP APIs", "Image Upload", "CLI Automation"],
+        role: "Automation Developer",
+        code: "https://github.com/la768/linkedin-agent",
+        demo: "",
+    },
+    {
+        id: 3,
+        name: "GuardianVault — Mobile Security Prototype",
+        description: "Developing a Flutter and Kotlin owner/guest workflow prototype exploring layered mobile authentication and safer restricted access. The repository currently presents a prototype; advanced biometric, anti-coercion, evidence-capture, and emergency flows described in planning material should not be assumed to be fully implemented or production-hardened.",
+        tools: ["Flutter", "Dart", "Kotlin", "Android", "Mobile Security", "BiometricPrompt"],
+        role: "Mobile Security Developer",
+        code: "https://github.com/la768/GUARDIAN-VALT-security-application",
+        demo: "",
+    },
+    {
+        id: 4,
+        name: "Vide — AI-Assisted Video Editing Pipeline",
+        description: "Developed a Python video-editing pipeline with AI-agent assistance for mining candidate clips, attaching selected clips to a timeline, coordinating voice-over and audio, rendering, and running validation checks. The agent helped with parts of the workflow; the project also includes scripted video, scene, speech, and music analysis, with human review of creative decisions and output.",
+        tools: ["Python", "AI Agents", "OpenCV", "FFmpeg", "PySceneDetect", "DeepFace", "faster-whisper", "librosa"],
+        role: "Website & Automation Developer",
+        code: "https://github.com/la768/Vide",
+        demo: "",
+    },
+    {
+        id: 5,
+        name: "Cybercrime Case & Link Verification Tracker",
+        description: "Built a case-management and link-monitoring dashboard for a Tamil Nadu Cybercrime Wing workflow. It supports case filing, assignment, status and evidence records, reporting, and automated availability checks across eight platforms. Implemented role-based access, session authentication, TOTP MFA hooks, audit logging, retry handling, scheduled/manual runs, and CSV-to-Sheets synchronization.",
+        tools: ["React 19", "Vite", "Express 5", "Python", "Playwright", "Google Sheets", "Apps Script", "RBAC", "TOTP MFA"],
+        role: "Full-Stack & Automation Developer — internship project",
+        code: '',
+        demo: '',
+    },
+    {
+        id: 6,
+        name: "Local Security Finding-to-Fix Lab",
+        description: "Created a local-only Express learning lab that demonstrates unsafe output rendering, weak input validation, and missing object authorization alongside fixed routes and regression tests. Documented the threat model, findings, reproduction workflow, and remediations. Designed for synthetic data and controlled local testing, not public deployment.",
+        tools: ["Node.js", "Express", "JavaScript", "Application Security", "Regression Testing"],
+        role: "Security Developer",
+        code: '',
+        demo: '',
+    },
+    {
+        id: 7,
+        name: "Authorized Web Security Assessment",
+        description: "Assessed an explicitly authorized training target and documented reflected XSS, error-based SQL injection, and an unrestricted file-upload issue with evidence, reproduction notes, impact, and recommended mitigations. The work was performed in a lab context; findings are not presented as a production audit or certification.",
+        tools: ["Burp Suite", "sqlmap", "Nmap", "Nikto", "Gobuster", "FFUF", "Arjun", "OWASP Testing"],
+        code: '',
+        role: "Security Assessment — authorized lab",
+        demo: '',
+    },
+    {
+        id: 8,
+        name: "Real-Time Ensemble ML & OCR Pipeline",
+        description: "Developed a Python pipeline that captures selected screen regions, extracts sequential data using OCR with fallback engines, and logs structured results to CSV. Combined classifiers and pattern-analysis methods for outcome predictions, with consensus decisions, retraining, confidence/accuracy tracking, and an auditable per-round decision trail.",
+        tools: ["Python", "OpenCV", "PyAutoGUI", "Tesseract", "RapidOCR", "EasyOCR", "scikit-learn", "CatBoost", "LightGBM", "HMM"],
+        code: 'https://github.com/la768/Lstm',
+        demo: '',
+        role: "Machine Learning & Automation Developer",
+    },
+];
+
+
+// Do not remove any property.
+// Leave it blank instead as shown below
+
+// {
+//     id: 1,
+//     name: '',
+//     description: "",
+//     tools: [],
+//     role: '',
+//     code: '',
+//     demo: '',
+// },

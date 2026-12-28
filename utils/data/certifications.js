@@ -1,0 +1,58 @@
+export const certifications = [
+  {
+    id: 1,
+    title: "Certificate in C, C++ and Python Programming — Distinction",
+    duration: "Completed Feb 2024",
+    institution: "Bharat Sevak Samaj · Jayahari Computer Education",
+    image: "/certificates/programming-c-cpp-python.jpg",
+  },
+  {
+    id: 2,
+    title: "Cyber Security Internship — Tamil Nadu Police Cyber Crime Wing",
+    duration: "Jun – Jul 2026",
+    institution: "Cyber Crime Wing Headquarters, Chennai",
+    image: "/certificates/tamil-nadu-police-cyber-crime-internship.jpg",
+  },
+  {
+    id: 3,
+    title: "Cyber Security Internship / In-Plant Training",
+    duration: "Dec 2025 – Feb 2026",
+    institution: "DLK Software Solutions, Chennai",
+    image: "/certificates/dlk-cyber-security-internship.jpg",
+  },
+  {
+    id: 4,
+    title: "Flutter Development Internship",
+    duration: "Jun – Aug 2025",
+    institution: "Skiez Technologies India Pvt. Ltd.",
+    image: "/certificates/flutter-development-internship.jpg",
+  },
+  {
+    id: 5,
+    title: "Cybersecurity Bootcamp — Participation",
+    duration: "Jan – Feb 2026",
+    institution: "RedTeam Hacker Academy",
+    image: "/certificates/cybersecurity-bootcamp.jpg",
+  },
+  {
+    id: 6,
+    title: "Mobile Application Security — Value Added Course",
+    duration: "Apr 2025",
+    institution: "Skill-Byte · Dhanalakshmi Srinivasan College of Engineering Technology",
+    image: "/certificates/mobile-application-security.jpg",
+  },
+  {
+    id: 7,
+    title: "State-Level Capture the Flag — HACKOPS",
+    duration: "Sep 2024",
+    institution: "SRM Valliammai Engineering College",
+    image: "/certificates/hackops-ctf.jpg",
+  },
+  {
+    id: 8,
+    title: "Tracking Timezone — Mini-Project Completion",
+    duration: "Sep 2024",
+    institution: "Dhanalakshmi Srinivasan College of Engineering and Technology",
+    image: "/certificates/tracking-timezone.jpg",
+  },
+]

@@ -11,9 +11,34 @@ import "./css/globals.scss";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-  title: "LAVANYA A â€” Cyber Security Student & Developer",
+  metadataBase: new URL("https://lavanya-portfolio-lava20.vercel.app"),
+  title: "LAVANYA A — Cyber Security Student & Developer",
   description:
     "Portfolio of LAVANYA A, a B.E. Cyber Security student showcasing application security, cybersecurity automation, software development, and machine-learning projects.",
+  openGraph: {
+    title: "LAVANYA A — Cyber Security Student & Developer",
+    description:
+      "Cybersecurity, software development, automation, and applied machine-learning portfolio.",
+    url: "https://lavanya-portfolio-lava20.vercel.app",
+    siteName: "Lavanya A Portfolio",
+    images: [
+      {
+        url: "/lavanya-social-photo.jpeg",
+        width: 1200,
+        height: 630,
+        alt: "Lavanya A — Cyber Security Student and Developer",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "LAVANYA A — Cyber Security Student & Developer",
+    description:
+      "Cybersecurity, software development, automation, and applied machine-learning portfolio.",
+    images: ["/lavanya-social-photo.jpeg"],
+  },
 };
 
 export default function RootLayout({ children }) {

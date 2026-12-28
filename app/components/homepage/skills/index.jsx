@@ -16,12 +16,6 @@ function Skills() {
           <div className="h-[1px] bg-gradient-to-r from-transparent via-violet-500 to-transparent  w-full" />
         </div>
       </div>
-      <div className="mt-8 flex justify-center">
-        <Link href="/skills" className="flex items-center gap-2 rounded-full bg-gradient-to-r from-pink-500 to-violet-600 px-6 py-3 text-sm font-semibold uppercase tracking-wider text-white transition-all hover:gap-4">
-          View More <span aria-hidden="true">→</span>
-        </Link>
-      </div>
-
       <div className="flex justify-center my-5 lg:py-8">
         <div className="flex  items-center">
           <span className="w-24 h-[2px] bg-[#1a1443]"></span>
@@ -88,6 +82,15 @@ function Skills() {
             );
           })}
         </Marquee>
+      </div>
+
+      <div className="relative z-10 mt-8 flex justify-center">
+        <Link
+          href="/skills"
+          className="pointer-events-auto inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-pink-500 to-violet-600 px-6 py-3 text-sm font-semibold uppercase tracking-wider text-white no-underline transition-all hover:gap-4 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#16f2b3] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0d1224]"
+        >
+          View More <span aria-hidden="true">→</span>
+        </Link>
       </div>
     </div>
   );

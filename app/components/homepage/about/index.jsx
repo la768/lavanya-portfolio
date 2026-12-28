@@ -28,7 +28,7 @@ function AboutSection() {
             width={280}
             height={280}
             alt="LAVANYA A profile photo"
-            className="rounded-lg transition-all duration-1000 grayscale hover:grayscale-0 hover:scale-110 cursor-pointer"
+            className="rounded-lg transition-all duration-1000 grayscale-0 hover:scale-110 cursor-pointer md:grayscale md:hover:grayscale-0"
             style={{ width: 'auto', height: 'auto' }}
           />
         </div>

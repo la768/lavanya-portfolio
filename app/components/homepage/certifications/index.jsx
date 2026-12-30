@@ -4,6 +4,7 @@ import { certifications } from "@/utils/data/certifications";
 import Image from "next/image";
 import { BsPersonWorkspace } from "react-icons/bs";
 import GlowCard from "../../helper/glow-card";
+import Link from "next/link";
 
 function Certifications() {
   return (
@@ -24,7 +25,9 @@ function Certifications() {
               <p className="relative text-center text-xs sm:text-sm text-[#16f2b3]">{certification.duration}</p>
               <div className="relative flex items-center gap-4 px-3 py-5">
                 {certification.image && (
-                  <Image src={certification.image} alt={`${certification.title} certificate`} width={96} height={72} className="h-16 w-20 shrink-0 rounded object-cover sm:h-20 sm:w-24" />
+                  <Link href={`/view?image=${encodeURIComponent(certification.image)}`} aria-label={`View ${certification.title} certificate`} className="relative z-10 shrink-0 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#16f2b3]">
+                    <Image src={certification.image} alt={`${certification.title} certificate`} width={96} height={72} className="h-16 w-20 rounded object-cover sm:h-20 sm:w-24" />
+                  </Link>
                 )}
                 <BsPersonWorkspace className="shrink-0 text-violet-500" size={32} />
                 <div>

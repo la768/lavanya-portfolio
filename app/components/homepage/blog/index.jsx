@@ -30,9 +30,9 @@ function Blog() {
       {images.length ? (
         <Marquee gradient={false} speed={55} pauseOnHover pauseOnClick>
           {images.map((file) => (
-            <a key={file} href={`/poc/${encodeURIComponent(file)}`} target="_blank" rel="noreferrer" aria-label={`Open POC image ${file}`} className="group mx-4 block h-56 w-80 overflow-hidden rounded-xl border border-[#1f223c] bg-[#11152c] transition-all duration-300 hover:scale-105 hover:border-violet-500 sm:h-72 sm:w-[26rem]">
+            <Link key={file} href={`/view?image=${encodeURIComponent(`/poc/${file}`)}`} aria-label={`View POC image ${file}`} className="group mx-4 block h-56 w-80 overflow-hidden rounded-xl border border-[#1f223c] bg-[#11152c] transition-all duration-300 hover:scale-105 hover:border-violet-500 sm:h-72 sm:w-[26rem]">
               <Image src={`/poc/${encodeURIComponent(file)}`} alt={file.replace(/[-_]/g, " ").replace(/\.[^.]+$/, "")} width={832} height={576} className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
-            </a>
+            </Link>
           ))}
         </Marquee>
       ) : (

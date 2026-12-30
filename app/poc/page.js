@@ -16,10 +16,10 @@ export default function PocPage() {
       {images.length ? (
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {images.map((file) => (
-            <a key={file} href={`/poc/${encodeURIComponent(file)}`} target="_blank" rel="noreferrer" className="group overflow-hidden rounded-xl border border-[#1f223c] bg-[#11152c] transition hover:border-violet-500">
+            <Link key={file} href={`/view?image=${encodeURIComponent(`/poc/${file}`)}`} className="group overflow-hidden rounded-xl border border-[#1f223c] bg-[#11152c] transition hover:border-violet-500">
               <Image src={`/poc/${encodeURIComponent(file)}`} alt={file.replace(/[-_]/g, " ").replace(/\.[^.]+$/, "")} width={960} height={640} className="aspect-[3/2] h-auto w-full object-cover transition-transform duration-500 group-hover:scale-105" />
               <p className="truncate p-3 text-sm text-gray-200">{file.replace(/[-_]/g, " ").replace(/\.[^.]+$/, "")}</p>
-            </a>
+            </Link>
           ))}
         </div>
       ) : (

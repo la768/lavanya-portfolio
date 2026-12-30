@@ -12,6 +12,14 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
   metadataBase: new URL("https://lavanya-portfolio-lava20.vercel.app"),
+  icons: {
+    icon: [
+      { url: "/favicon.ico?v=2", sizes: "32x32", type: "image/x-icon" },
+      { url: "/icon.png?v=2", sizes: "512x512", type: "image/png" },
+    ],
+    shortcut: "/favicon.ico?v=2",
+    apple: "/icon.png?v=2",
+  },
   title: "LAVANYA A — Cyber Security Student & Developer",
   description:
     "Portfolio of LAVANYA A, a B.E. Cyber Security student showcasing application security, cybersecurity automation, software development, and machine-learning projects.",
